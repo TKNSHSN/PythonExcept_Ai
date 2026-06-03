@@ -1,0 +1,2 @@
+# PythonExcept_Ai
+try/except写法保证Robustness？那写的程序遇到问题让ai处理岂不是更能保证此程序无需人为干预了？
