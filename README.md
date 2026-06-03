@@ -1,5 +1,9 @@
-# pyexcept_ai
+# PythonExcept_Ai
 
+> try/except写法保证Robustness？那写的程序遇到问题让ai处理岂不是更能保证此程序无需人为干预了？
+>
+> 
+>
 > AI 驱动的「即插即用」Python 异常处理库。把 `try/except` 交给 AI 决策:能恢复就继续,能修就写脚本,救不了就生成日志再退出。
 
 ## 特性
@@ -134,3 +138,4 @@ pytest
 ## License
 
 MIT
+
